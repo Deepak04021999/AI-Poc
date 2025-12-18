@@ -1,0 +1,64 @@
+[
+  {
+    "issue": "POS transaction timeout during billing",
+    "resolution": [
+      "Restart POS application",
+      "Check internet connectivity",
+      "Retry billing after 2 minutes"
+    ]
+  },
+  {
+    "issue": "Barcode scanner not reading labels",
+    "resolution": [
+      "Clean the scanner lens with a microfiber cloth",
+      "Check the USB/Serial connection to the terminal",
+      "Ensure the barcode is not crinkled or poorly printed",
+      "Reset the scanner by scanning the 'Factory Reset' barcode in the manual"
+    ]
+  },
+  {
+    "issue": "Receipt printer not printing or paper jam",
+    "resolution": [
+      "Open the printer cover and clear any stuck paper",
+      "Ensure the thermal paper roll is facing the correct direction",
+      "Check if the 'Error' LED light is blinking red",
+      "Verify the printer is set as the default device in POS settings"
+    ]
+  },
+  {
+    "issue": "Card reader showing 'Connection Error'",
+    "resolution": [
+      "Restart the payment terminal",
+      "Verify the Ethernet or Wi-Fi connection is active",
+      "Check if the merchant gateway service is down",
+      "Reseat the integration cable between the POS and the card reader"
+    ]
+  },
+  {
+    "issue": "Price discrepancy for scanned items",
+    "resolution": [
+      "Trigger a 'Master Data Sync' from the settings menu",
+      "Clear the local POS cache",
+      "Check the backend inventory management system for price updates",
+      "Verify the item is not part of a conflicting promotion"
+    ]
+  },
+  {
+    "issue": "Cash drawer failing to open automatically",
+    "resolution": [
+      "Check the RJ11 cable connection between the printer and the drawer",
+      "Ensure the drawer is not physically locked with the manual key",
+      "Check the printer settings to ensure 'Open Drawer' is enabled after printing",
+      "Inspect the drawer tracks for physical obstructions like coins"
+    ]
+  },
+  {
+    "issue": "POS software freezing or running slow",
+    "resolution": [
+      "Close background applications running on the terminal",
+      "Check for pending OS or software updates",
+      "Perform a full system reboot",
+      "Ensure the local disk drive has at least 10% free space"
+    ]
+  }
+]

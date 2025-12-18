@@ -1,0 +1,10 @@
+streamlit
+ollama
+sentence-transformers
+faiss-cpu
+pytesseract
+pillow
+groq
+requests
+paddlepaddle
+paddleocr

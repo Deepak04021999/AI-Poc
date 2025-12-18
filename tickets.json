@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "summary": "Incomplete query; unable to determine issue",
+    "severity": "Low",
+    "status": "OPEN",
+    "created_at": "2025-12-17T18:40:17.197024",
+    "description": "who is the \n"
+  },
+  {
+    "id": 2,
+    "summary": "User asked about the Prime Minister of India, which is unrelated to POS support.",
+    "severity": "Low",
+    "status": "OPEN",
+    "created_at": "2025-12-17T18:43:23.322053",
+    "description": "who is the pm of india\n"
+  },
+  {
+    "id": 3,
+    "summary": "No issue description provided",
+    "severity": "Low",
+    "status": "OPEN",
+    "created_at": "2025-12-17T19:00:26.090706",
+    "description": ""
+  },
+  {
+    "id": 4,
+    "summary": "No issue description provided",
+    "severity": "Low",
+    "status": "OPEN",
+    "created_at": "2025-12-17T19:02:05.990734",
+    "description": ""
+  },
+  {
+    "id": 5,
+    "summary": "No issue description provided",
+    "severity": "Low",
+    "status": "OPEN",
+    "created_at": "2025-12-17T19:02:33.325010",
+    "description": ""
+  },
+  {
+    "id": 6,
+    "summary": "No issue description provided",
+    "severity": "Low",
+    "status": "OPEN",
+    "created_at": "2025-12-17T19:03:57.156192",
+    "description": ""
+  },
+  {
+    "id": 7,
+    "summary": "Transaction timed out during processing",
+    "severity": "High",
+    "status": "OPEN",
+    "created_at": "2025-12-18T04:46:45.826914",
+    "description": "POS Transaction timeout"
+  },
+  {
+    "id": 8,
+    "summary": "Common POS issues include hardware failures, software glitches, network connectivity problems, and payment processing errors.",
+    "severity": "Low",
+    "status": "OPEN",
+    "created_at": "2025-12-18T10:31:21.783645",
+    "description": "what are the POS issues"
+  },
+  {
+    "id": 9,
+    "summary": "Inquiry about Adactin's location, not related to POS support",
+    "severity": "Low",
+    "status": "OPEN",
+    "created_at": "2025-12-18T11:06:54.240449",
+    "description": "Adactin is based out of?"
+  }
+]
